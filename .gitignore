@@ -1,0 +1,26 @@
+# 환경/시크릿
+.env
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+*.egg-info/
+.eggs/
+
+# Streamlit 로컬 시크릿 (배포 시에는 Cloud Secrets 사용)
+.streamlit/secrets.toml
+
+# 데이터/임시 파일 (선택)
+*.xlsx
+*.xls
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
